@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-banner.jpg" alt="de-aigc-loop hero banner" width="100%" />
+</p>
+
 # de-aigc-loop
 
 > **自进化中文学术写作与降 AIGC 率 Agent Skill（对标知网标准 · 离线双引擎 · 全学科适用）**  
@@ -14,6 +18,13 @@
 
 ## 核心架构与自进化闭环
 
+<p align="center">
+  <img src="assets/architecture-loop.jpg" alt="de-aigc-loop self-evolving closed-loop architecture" width="100%" />
+</p>
+
+<details>
+<summary>展开查看 Mermaid 文本流程图</summary>
+
 ```mermaid
 flowchart LR
     M[(memory/ 自进化记忆库<br/>write_rules.md / blacklist.json<br/>cases.jsonl / evolution_log.md)]
@@ -29,6 +40,8 @@ flowchart LR
     S2 -->|未达标| S3 --> S4 --> S2
     S2 -->|达标 < 15%| S5 --> S6 --> M
 ```
+
+</details>
 
 ---
 
@@ -50,6 +63,10 @@ flowchart LR
 ---
 
 ## 跨学科实测效果（脱敏基准）
+
+<p align="center">
+  <img src="assets/benchmark-guardrails.jpg" alt="de-aigc-loop cross-disciplinary benchmark and four guardrails" width="100%" />
+</p>
 
 | 测试场景 | 规模 | 初始模拟知网 AI 率 | 终稿模拟知网 AI 率 | 降幅 | 关键进化沉淀 |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -175,6 +192,10 @@ de-aigc-loop/
 ├── pyproject.toml            # Python 项目元数据与依赖声明
 ├── requirements.txt          # pip 依赖清单
 ├── LICENSE                   # MIT 开源协议
+├── assets/                   # README 视觉插图资源
+│   ├── hero-banner.jpg       # 仓库顶部 Hero Banner
+│   ├── architecture-loop.jpg # 6 步自进化闭环与外部校准架构图
+│   └── benchmark-guardrails.jpg # 跨学科基准与四重防线可视化
 ├── scripts/
 │   ├── detect.py             # 离线双引擎检测器（Anx2026 + zhv3 + 动态规则）
 │   ├── loop_guard.py         # 防反弹合并 / Best-of-K 优选 / 自进化 / 外部校准
