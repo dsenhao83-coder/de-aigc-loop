@@ -1,0 +1,14 @@
+[project]
+name = "de-aigc-loop"
+version = "1.3.0"
+description = "Self-evolving Chinese academic writing and CNKI-aligned AIGC-rate reduction Agent Skill"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+    "safetensors>=0.4.0",
+    "python-docx>=1.1.0",
+    "huggingface-hub>=0.23.0",
+]

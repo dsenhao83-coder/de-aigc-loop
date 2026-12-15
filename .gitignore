@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Local model cache (downloaded via scripts/download_models.py)
+.hf_cache/
+
+# Working runs & private drafts
+runs/
+reports/
+*.docx
+*.pdf
+.DS_Store
